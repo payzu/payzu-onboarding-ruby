@@ -6,10 +6,10 @@ IA: leia o [AGENTS.md](AGENTS.md).
 
 ## Instalação
 
-Use Ruby 3.1 ou superior e Git. Adicione a gem ao `Gemfile` e execute `bundle install`.
+Use Ruby 3.1 ou superior. Adicione a gem ao `Gemfile` e execute `bundle install`.
 
 ```ruby
-gem 'payzu-onboarding', git: 'https://github.com/payzu/payzu-onboarding-ruby.git', tag: '0.3.1'
+gem 'payzu-onboarding'
 ```
 
 Se usar `PayZu::Onboarding::Auth.google`, adicione também `gem 'googleauth'` ao `Gemfile`.

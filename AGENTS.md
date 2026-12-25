@@ -7,11 +7,11 @@ Official Ruby SDK to open accounts and to check a person by the face, for code t
 In the `Gemfile`, then `bundle install`:
 
 ```ruby
-gem 'payzu-onboarding', git: 'https://github.com/payzu/payzu-onboarding-ruby.git', tag: '0.3.1'
+gem 'payzu-onboarding'
 gem 'googleauth'
 ```
 
-Ruby 3.1 or later. It is not on RubyGems: always install from this repository, with the version. `googleauth` is only for `Auth.google`.
+Ruby 3.1 or later. `googleauth` is only for `Auth.google`.
 
 ## Credentials and environments
 

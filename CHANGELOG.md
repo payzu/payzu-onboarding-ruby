@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+### Novo
+
+- O SDK sai no RubyGems. Troque a instalação pelo GitHub por `gem 'payzu-onboarding'`.
+
+### Correções
+
+- `check_kind` nulo não derruba mais a lista de autenticações faciais.
+
 ## 0.3.1
 
 - Sem mudança nesta linguagem.
